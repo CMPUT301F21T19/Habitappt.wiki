@@ -10,11 +10,19 @@ Collaborator:
 
 ## Habit Event
 Responsibility:
-* For a given ha
-*  
+* For a given habit, track the given habits frequency, duration
+* also track whether regular, unbroken, and/or shared
 
 Collaborator:
 * Habit 
+
+## User
+Responsibility:
 * 
+* 
+
+Collaborator:
+* 
+
 
 
