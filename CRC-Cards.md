@@ -9,8 +9,8 @@ Collaborator:
 
 ## Habit Event:
 Responsibility:
-* Attributes: all information regarding a given habit event, including title, reason, start date, frequency (weekly)
-* Methods: adds and/or modifies habits 
+* all information regarding a given habit event, including title, reason, start date, frequency (weekly)
+* adds and/or modifies habits 
 
 
 
