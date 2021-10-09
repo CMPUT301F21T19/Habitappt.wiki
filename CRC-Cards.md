@@ -1,7 +1,9 @@
 # CRC Cards
 ## Habit:
-	Responsibility:
--	Track habit
+	
+Responsibility: 
+* Contains all information regarding a given habit, including title, reason, start date, frequency (weekly)
+* 
 Collaborator:
 -	Idk
 
