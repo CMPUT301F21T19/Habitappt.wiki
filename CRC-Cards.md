@@ -16,7 +16,7 @@ Responsibility:
 Collaborator:
 * Habit 
 
-## User
+## Profile
 Responsibility:
 * keeps all information for corresponding user: Name, email, corresponding habits
 * if tracked, also stores geolocation info
