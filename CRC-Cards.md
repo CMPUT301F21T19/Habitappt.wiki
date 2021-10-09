@@ -19,6 +19,7 @@ Collaborator:
 ## User
 Responsibility:
 * keeps all information for corresponding user: Name, email, corresponding habits
+* if tracked, also stores geolocation info
 
 
 Collaborator:
