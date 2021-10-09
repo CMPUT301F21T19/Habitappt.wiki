@@ -18,11 +18,11 @@ Collaborator:
 
 ## User
 Responsibility:
-* 
-* 
+* keeps all information for corresponding user: Name, email, corresponding habits
+
 
 Collaborator:
-* 
+* Habit (list of their habits)
 
 
 
