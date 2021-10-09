@@ -6,6 +6,7 @@ Responsibility:
 
 Collaborator:
 * Habit Event
+* User
 
 ## Habit Event
 Responsibility:
