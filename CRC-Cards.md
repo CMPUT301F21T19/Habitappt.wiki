@@ -1,17 +1,17 @@
-CRC Cards
-Habit:
+# CRC Cards
+## Habit:
 	Responsibility:
 -	Track habit
 Collaborator:
 -	Idk
 
-Habit:
+## Habit:
 	Responsibility:
 -	Track habit
 Collaborator:
 -	idk
 
-Habit:
+## Habit:
 	Responsibility:
 -	Track habit
 Collaborator:
