@@ -1,1 +1,1 @@
-![](https://cdn.discordapp.com/attachments/882766117226033184/896620090764689418/301_project_GUI.pdf)
+![](https://github.com/CMPUT301F21T19/Habitappt/blob/4e0fcd3726a99bc2f746dbed40e7cd6358e521ab/docs/301%20project%20GUI.png)![]
