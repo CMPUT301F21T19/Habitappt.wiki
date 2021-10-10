@@ -2,7 +2,7 @@
 
 ## **Habit:**
 
-Responsibility:
+### Responsibility:
 
 - Contains information about a habit such as
   - Title
@@ -11,43 +11,43 @@ Responsibility:
 - Contains a visual indicator displaying how closely the user is following their habits over time.
 - Deletable.
 
-Collaborators:
+### Collaborators:
 
 - Edit Habit Activity
 
-**Edit Habit Activity:**
+## **Edit Habit Activity:**
 
-Responsibility:
+### Responsibility:
 
 - Facilitates the editing and creation of new habits to add to the habit list
 
-Collaborators:
+### Collaborators:
 
 - Habit List (appends to this)
 
-**Habit List:**
+## **Habit List:**
 
-Responsibility:
+### Responsibility:
 
 - Contains all habits of an individual user
 
-Collaborators:
+### Collaborators:
 
 - Habit, Edit Habit Activity
 
-**Daily Habit List:**
+## **Daily Habit List:**
 
-Responsibility:
+### Responsibility:
 
 - Contains all of the habits that need to be completed today
 
-Collaborators
+### Collaborators
 
 - Habit, Habit List
 
-**Habit Event:**
+## **Habit Event:**
 
-Responsibility:
+### Responsibility:
 
 - Contains information about a specific event associated to a single user&#39;s hobby
   - Image
@@ -56,77 +56,77 @@ Responsibility:
   - Associated habit
 - Deletable
 
-Collaborators:
+### Collaborators:
 
 - Habit, Habit List
 
-**Edit Habit Event Activity:**
+## **Edit Habit Event Activity:**
 
-Responsibility:
+### Responsibility:
 
 - Facilitates the editing and creation of a new habit event
 
-Collaborators:
+### Collaborators:
 
 - Habit, Habit Event
 
-**User Feed Activity:**
+## **User Feed Activity:**
 
-Responsibility:
+### Responsibility:
 
 - Displays habit events of all followed users
 
-Collaborators:
+### Collaborators:
 
 - Habit Event, Profile Activity
 
-**Profile Activity:**
+## **Profile Activity:**
 
-Responsibility:
+### Responsibility:
 
 - Displays all of a person&#39;s habits and habit activities
 - Contains information about a user
   - Name
   - Email
 
-Collaborators:
+### Collaborators:
 
 - Habit, Habit Event, Habit List
 
-**Notifications Activity:**
+## **Notifications Activity:**
 
-Responsibility:
+### Responsibility:
 
 - Display all follow requests made by other users
 
-Collaborators:
+### Collaborators:
 
 - Profile Activity
 
-**Search Activity:**
+## **Search Activity:**
 
-Responsibility:
+### Responsibility:
 
 - Lets a user search for other profiles in the system and make follow requests, or view the profiles of somebody that they already have permission to follow
 
-Collaborators:
+### Collaborators:
 
 - Notifications Activity, Profile Activity
 
-**Edit Profile Activity:**
+## **Edit Profile Activity:**
 
-Responsibility:
+### Responsibility:
 
 - Lets a user edit their profile details
   - Password, email, name, etc.
 
-Collaborators:
+### Collaborators:
 
 - Profile Activity
 
-**Navigation Bar:**
+## **Navigation Bar:**
 
-Responsibility:
+### Responsibility:
 
 - Lets a user navigate to different activities from a floating menu bar at the bottom of their screen
   - Profile Activity (personal)
@@ -134,6 +134,6 @@ Responsibility:
   - Search Activity
   - Add habit event or habit
 
-Collaborators:
+### Collaborators:
 
 - Profile Activity, User Feed Activity, Search Activity, Edit Habit Activity, Edit Habit Event Activity
