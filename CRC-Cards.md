@@ -1,6 +1,6 @@
 # CRC Cards
 
-Habit:
+**Habit:**
 
 Responsibility:
 
@@ -15,7 +15,7 @@ Collaborators:
 
 - Edit Habit Activity
 
-Edit Habit Activity:
+**Edit Habit Activity:**
 
 Responsibility:
 
@@ -25,7 +25,7 @@ Collaborators:
 
 - Habit List (appends to this)
 
-Habit List:
+**Habit List:**
 
 Responsibility:
 
@@ -35,7 +35,7 @@ Collaborators:
 
 - Habit, Edit Habit Activity
 
-Daily Habit List:
+**Daily Habit List:**
 
 Responsibility:
 
@@ -45,7 +45,7 @@ Collaborators
 
 - Habit, Habit List
 
-Habit Event:
+**Habit Event:**
 
 Responsibility:
 
@@ -60,7 +60,7 @@ Collaborators:
 
 - Habit, Habit List
 
-Edit Habit Event Activity:
+**Edit Habit Event Activity:**
 
 Responsibility:
 
@@ -70,7 +70,7 @@ Collaborators:
 
 - Habit, Habit Event
 
-User Feed Activity:
+**User Feed Activity:**
 
 Responsibility:
 
@@ -80,7 +80,7 @@ Collaborators:
 
 - Habit Event, Profile Activity
 
-Profile Activity:
+**Profile Activity:**
 
 Responsibility:
 
@@ -93,7 +93,7 @@ Collaborators:
 
 - Habit, Habit Event, Habit List
 
-Notifications Activity:
+**Notifications Activity:**
 
 Responsibility:
 
@@ -103,7 +103,7 @@ Collaborators:
 
 - Profile Activity
 
-Search Activity:
+**Search Activity:**
 
 Responsibility:
 
@@ -113,7 +113,7 @@ Collaborators:
 
 - Notifications Activity, Profile Activity
 
-Edit Profile Activity:
+**Edit Profile Activity:**
 
 Responsibility:
 
@@ -124,7 +124,7 @@ Collaborators:
 
 - Profile Activity
 
-Navigation Bar:
+**Navigation Bar:**
 
 Responsibility:
 
