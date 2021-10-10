@@ -118,7 +118,7 @@
 ### Responsibility:
 
 - Lets a user edit their profile details
-  - Password, email, name, etc.
+  - Password, username, etc.
 
 ### Collaborators:
 
