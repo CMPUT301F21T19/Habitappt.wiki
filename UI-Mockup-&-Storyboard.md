@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F21T19/Habitappt/blob/f0e4984d016295a01f9e48fdb69249fe0a1f8cd4/docs/301%20project%20GUI.png)
+![](https://github.com/CMPUT301F21T19/Habitappt/blob/main/docs/301%20project%20GUI.png)
