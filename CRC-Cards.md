@@ -1,7 +1,8 @@
 # CRC Cards
 This wiki page contains all of the CRC cards pertaining to the UI diagram.
+
 ## **Habit:**
-Represents a habit a user can have. Contains information about the habit.
+Class represents a habit a user can have. Contains information about the habit.
 ### Responsibility:
 
 - Contains information about a habit such as
@@ -19,8 +20,18 @@ Represents a habit a user can have. Contains information about the habit.
 - Habit Event
 - Edit Habit Event Activity
 
+## **Habit Fragment:**
+A fragment that displays a specific habits information, and a list of associated habit events.
+### Responsibility:
+
+- Contains information about a specific habit and displays all associated habit events
+
+### Collaborators:
+
+- Habit, Habit Event List
+
 ## **Edit Habit Activity:**
-A screen that allows a user to edit a habits info, or create a new habit.
+A activity that allows a user to edit a habits info, or create a new habit.
 ### Responsibility:
 
 - Facilitates the editing and creation of new habits to add to the habit list
@@ -50,7 +61,7 @@ A list that contains all of the habits a user must complete today.
 - Habit, Habit List
 
 ## **Habit Event:**
-Represents a event associated to a specific habit.
+A class that represents a event associated to a specific habit.
 ### Responsibility:
 
 - Contains information about a specific event associated to a single user&#39;s hobby
@@ -64,6 +75,7 @@ Represents a event associated to a specific habit.
 
 - Habit, Habit List
 
+
 ## **Edit Habit Event Activity:**
 A screen that allows a user to edit a habit events info, or add a new habit event.
 ### Responsibility:
@@ -75,7 +87,7 @@ A screen that allows a user to edit a habit events info, or add a new habit even
 - Habit, Habit Event
 
 ## **Profile Activity:**
-Contains a users information, such as all of their habits and associated habit events, and all of the habits they must complete today.
+A activity that displays a users information, such as all of their habits and associated habit events, and all of the habits they must complete today.
 ### Responsibility:
 
 - Displays all of a person&#39;s habits and daily habits
@@ -88,7 +100,7 @@ Contains a users information, such as all of their habits and associated habit e
 - Habit, Habit Event, Habit List
 
 ## **Search Activity:**
-A screen that allows a user to search and request to follow another user of habitappt.
+A activity that allows a user to search and request to follow another user of habitappt.
 ### Responsibility:
 
 - Lets a user search for other profiles in the system and make follow requests, or view the profiles of somebody that they already have permission to follow
@@ -98,7 +110,7 @@ A screen that allows a user to search and request to follow another user of habi
 - Notifications Activity, Profile Activity
 
 ## **Edit Profile Activity:**
-A screen that allows a user to edit their profiles details.
+A activity that allows a user to edit their profiles details.
 ### Responsibility:
 
 - Lets a user edit their profile details
