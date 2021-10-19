@@ -1,14 +1,14 @@
 ## Part 3, Week 1
 
-**first UI framework linking all activities and fragments:**	3 people Andrew, logan, Sohaib
+**first UI framework linking all activities and fragments:** Andrew, Logan, Sohaib
 						
-**habit class:** 1 person, Sohaib
+**habit class:** Sohaib
 
-**habit event class:** 2 people, aden, sohaib		
+**habit event class:** Aden & Sohaib		
 
-**geo fragment research:** 1 person, abrar
+**geo fragment research:** Abrar
 
-**setting up a firebase:** 1 person, Hamzah
+**setting up a firebase:** Hamzah
 
 ### Notes
 * Add test cases as you go along
