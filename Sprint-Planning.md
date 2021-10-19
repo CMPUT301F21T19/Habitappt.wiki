@@ -1,30 +1,16 @@
 ## Part 3, Week 1
 
-iterationSprint Plan 1
+first UI framework linking all activites and fragments:	3 people Andrew, logan, Sohaib
+						
+habit class: 1 person, Sohaib
 
-main activity, first UI framework
-link all activites and fragments			 3 people Andrew, logan, Sohaib
-navigation bar							
+habit event class: 2 people, aden, sohaib		
 
+geo fragment research: 1 person, abrar
 
-Habit List class extenpds customlist			
+setting up a firebase: 1 person, Hamzah
 
-
-habit class						1 person  Sohaib
-	habit event fragment
-
-
-Add/Edit Habit Activity
-	habit event class				1 person  aden, sohaib		
-		Edit Habit Event Activity
-
-	geo fragment					1 person  abrar
-
-
-Profile Activity
-
-Search Activity
-
-setting up a firebase					1 person  Hamzah
+### Notes
+* Add test cases as you go along
 
 Saturday 10am Review
