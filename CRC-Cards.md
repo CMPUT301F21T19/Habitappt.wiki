@@ -69,6 +69,7 @@ A class that represents a event associated to a specific habit.
   - Comment
   - Location
   - Associated habit
+  - Date
 - Deletable
 
 ### Collaborators:
