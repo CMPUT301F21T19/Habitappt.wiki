@@ -10,31 +10,38 @@ Class represents a habit a user can have. Contains information about the habit.
   - Reason
   - Date to start
 - Contains a visual indicator displaying how closely the user is following their habits over time.
-- Contains habit events related to the habit.
+- Contains a list of habit events related to the habit.
 - Contains a button to add a new habit event to this habit.
 - Deletable.
 
 ### Collaborators:
 
 - Edit Habit Activity
-- Habit Event
+- Habit Event List
 - Edit Habit Event Activity
 
 ## **Habit Fragment:**
 A fragment that displays a specific habits information, and a list of associated habit events.
 ### Responsibility:
 
-- Contains information about a specific habit and displays all associated habit events
+- Displays information about a specific habit
+- Displays habit event list
+- Contains button to edit a habit
+- Contains button to edit a habit activity
 
 ### Collaborators:
 
-- Habit, Habit Event List
+- Habit, Habit Event List, Edit Habit Activity, Edit Habit Event Activity
 
 ## **Edit Habit Activity:**
 A activity that allows a user to edit a habits info, or create a new habit.
 ### Responsibility:
 
 - Facilitates the editing and creation of new habits to add to the habit list
+- Change properties of a habit
+  - Title
+  - Reason
+  - Date to start
 
 ### Collaborators:
 
@@ -74,7 +81,7 @@ A class that represents a event associated to a specific habit.
 
 ### Collaborators:
 
-- Habit, Habit List
+- Habit
 
 
 ## **Edit Habit Event Activity:**
@@ -82,10 +89,16 @@ A screen that allows a user to edit a habit events info, or add a new habit even
 ### Responsibility:
 
 - Facilitates the editing and creation of a new habit event
+- Add/ and or change properties of a habit event:
+  - Image
+  - Comment
+  - Location
+  - Associated habit
+  - Date
 
 ### Collaborators:
 
-- Habit, Habit Event
+- Habit, Habit Event, Habit Fragment
 
 ## **Profile Activity:**
 A activity that displays a users information, such as all of their habits and associated habit events, and all of the habits they must complete today.
@@ -104,11 +117,12 @@ A activity that displays a users information, such as all of their habits and as
 A activity that allows a user to search and request to follow another user of habitappt.
 ### Responsibility:
 
-- Lets a user search for other profiles in the system and make follow requests, or view the profiles of somebody that they already have permission to follow
+- Search for users
+- Make Follow Requests
 
 ### Collaborators:
 
-- Notifications Activity, Profile Activity
+- Profile Activity
 
 ## **Edit Profile Activity:**
 A activity that allows a user to edit their profiles details.
@@ -116,21 +130,23 @@ A activity that allows a user to edit their profiles details.
 
 - Lets a user edit their profile details
   - Password, username, etc.
+- Lets a user see their followers and following
+- Contains a button that lets a user request to follow another user
 
 ### Collaborators:
 
-- Profile Activity
+- Profile Activity, Search Activity
 
 ## **Navigation Bar:**
 A menu bar that appears at the bottom of every screen that allows a user to change between activities.
 ### Responsibility:
 
 - Lets a user navigate to different activities from a floating menu bar at the bottom of their screen
-  - Profile Activity (personal)
-  - User Feed
-  - Search Activity
-  - Add habit event or habit
+  - Profile Activity
+  - Daily Habit List
+  - Habit List
+
 
 ### Collaborators:
 
-- Profile Activity, User Feed Activity, Search Activity, Edit Habit Activity, Edit Habit Event Activity
+- Profile Activity, Daily Habit List, Habit List
