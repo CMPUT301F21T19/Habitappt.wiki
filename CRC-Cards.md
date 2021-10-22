@@ -52,6 +52,8 @@ A list that contains all of a users habits.
 ### Responsibility:
 
 - Contains all habits of an individual user
+  - Visual Indicator
+  - Name of habit
 
 ### Collaborators:
 
