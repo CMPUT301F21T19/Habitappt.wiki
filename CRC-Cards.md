@@ -110,6 +110,9 @@ A activity that displays a users information, such as all of their habits and as
 - Contains information about a user
   - Name
   - Email
+- If viewing your own profile:
+  - Lets a user see their followers and following
+  - Contains a button that lets a user request to follow another user
 
 ### Collaborators:
 
@@ -132,8 +135,7 @@ A activity that allows a user to edit their profiles details.
 
 - Lets a user edit their profile details
   - Password, username, etc.
-- Lets a user see their followers and following
-- Contains a button that lets a user request to follow another user
+
 
 ### Collaborators:
 
