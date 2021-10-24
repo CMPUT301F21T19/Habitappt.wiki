@@ -1,4 +1,6 @@
-## Part 3, Week 1
+# Week 1
+
+## First Meeting
 
 ### Assignments
 
@@ -15,5 +17,17 @@
 ### Notes
 * Add test cases as you go along
 
-**Thursday Sprint Review**
-**Saturday 10am Review**
+## TA Meeting
+
+### Attended:
+- Everyone
+
+### Discussion:
+
+- CRC cards should be made less wordy
+- CRC cards need more description of functionality
+- Make them look like cards
+
+- Use issues more
+- Set up milestones
+- Get started on UML early!
