@@ -2,7 +2,7 @@
 
 ## First Meeting
 
-### Assignments
+### <ins>Assignments:</ins>
 
 **first UI framework linking all activities and fragments:** Andrew, Logan, Sohaib
 						
@@ -14,7 +14,7 @@
 
 **setting up a firebase:** Hamzah
 
-### Notes
+### <ins>Notes</ins>
 * Add test cases as you go along
 
 ## TA Meeting
