@@ -17,6 +17,7 @@
 ### <ins>Notes</ins>
 * Add test cases as you go along
 
+
 ## TA Meeting
 
 ### <ins>Attended:</ins>
@@ -31,3 +32,24 @@
 - Use issues more
 - Set up milestones
 - Get started on UML early!
+
+
+## Oct, 23rd Meeting
+
+### <ins>Attended:</ins>
+- Everyone
+
+### <ins>Assignments:</ins>
+
+**US 01.01.01 - 01.08.01:** Andrew, Logan	
+**US 01.06.01, 01.09.01:** Hamzah, Sohaib
+**UML Diagrams:** Aden, Abrar
+**Javadoc & Test Cases:** Sohaib
+
+
+### <ins>Discussion:</ins>
+
+- 
+
+
+
