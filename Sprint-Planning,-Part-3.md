@@ -42,8 +42,11 @@
 ### <ins>Assignments:</ins>
 
 **US 01.01.01 - 01.08.01:** Andrew, Logan	
+
 **US 01.06.01, 01.09.01:** Hamzah, Sohaib
+
 **UML Diagrams:** Aden, Abrar
+
 **Javadoc & Test Cases:** Sohaib
 
 
