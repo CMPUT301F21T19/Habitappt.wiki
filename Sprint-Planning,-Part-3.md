@@ -19,10 +19,10 @@
 
 ## TA Meeting
 
-### Attended:
+### <ins>Attended:</ins>
 - Everyone
 
-### Discussion:
+### <ins>Discussion:</ins>
 
 - CRC cards should be made less wordy
 - CRC cards need more description of functionality
