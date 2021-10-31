@@ -52,7 +52,30 @@
 
 ### <ins>Discussion:</ins>
 
-- 
+## Oct, 31st Meeting
 
+### <ins>Attended:</ins>
+- Everyone
+
+### <ins>Assignments:</ins>
+
+**US 01.01.01 public/private:** Andrew, Logan
+
+**US 01.09.01:** Aden, Abrar
+
+**UML Diagrams:** Aden, Abrar, Hamzah
+
+**Javadoc & Test Cases:** Aden, Abrar, Sohaib
+
+** Clean Up UI/ Update Mockup:** Sohaib
+
+
+### <ins>Discussion:</ins>
+
+- Finishing up project part 3. 
+- Cleaning up UI
+- Finishing up UML, using MVC.
+- Finishing up test cases, using github actions.
+- Updating US 01.01.01 for public and private habits.
 
 
