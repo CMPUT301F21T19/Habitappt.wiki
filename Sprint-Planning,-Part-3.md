@@ -85,13 +85,11 @@
 
 ### <ins>Assignments:</ins>
 
-**US 01.01.01 public/private:** Andrew, Logan
-
 **US 01.09.01:** Aden, Abrar
 
 **UML Diagrams:** Aden, Abrar, Hamzah
 
-**Javadoc & Test Cases:** Aden, Abrar, Sohaib
+**Javadoc & Test Cases:** Aden, Abrar, Sohaib, Andrew
 
 ** Clean Up UI/ Update Mockup:** Sohaib, Logan
 
@@ -102,5 +100,6 @@
 - Finishing up UML.
 - Discussing function to calculate score.
 - Discussed Shared Helper
+- Create issues for each javadoc and test case
 
 
