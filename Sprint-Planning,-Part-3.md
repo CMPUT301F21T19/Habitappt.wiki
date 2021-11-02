@@ -78,4 +78,29 @@
 - Finishing up test cases, using github actions.
 - Updating US 01.01.01 for public and private habits.
 
+## Nov, 1st Meeting
+
+### <ins>Attended:</ins>
+- Everyone
+
+### <ins>Assignments:</ins>
+
+**US 01.01.01 public/private:** Andrew, Logan
+
+**US 01.09.01:** Aden, Abrar
+
+**UML Diagrams:** Aden, Abrar, Hamzah
+
+**Javadoc & Test Cases:** Aden, Abrar, Sohaib
+
+** Clean Up UI/ Update Mockup:** Sohaib, Logan
+
+
+### <ins>Discussion:</ins>
+
+- Went over design UI.
+- Finishing up UML.
+- Discussing function to calculate score.
+- Discussed Shared Helper
+
 
