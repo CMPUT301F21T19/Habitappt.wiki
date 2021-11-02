@@ -1,156 +1,114 @@
 # CRC Cards
-This wiki page contains all of the CRC cards pertaining to the UI diagram.
+This wiki page contains all of the CRC cards pertaining to HabitAppt.
 
 ## **Habit:**
-Class represents a habit a user can have. Contains information about the habit.
-### Responsibility:
+Description: Class represents a habit a user can have. Contains information about the habit.
+|Responsibilities:|Collaborators:|
+|---------------|---------------|
+|Knows Title|Habit Event List|
+|Knows Reason|Edit Habit Event Activity|
+|Knows Date To Start|Edit Habit Activity|
+|Contains a visual indicator displaying how closely the user is following their habits over time.|
+|Contains a list of habit events related to the habit.|
+|Contains a button to add a new habit event to this habit.|
+|Deletable.|
+--------------
 
-- Contains information about a habit such as
-  - Title
-  - Reason
-  - Date to start
-- Contains a visual indicator displaying how closely the user is following their habits over time.
-- Contains a list of habit events related to the habit.
-- Contains a button to add a new habit event to this habit.
-- Deletable.
-
-### Collaborators:
-
-- Edit Habit Activity
-- Habit Event List
-- Edit Habit Event Activity
-
-## **Habit Fragment:**
+## **View Habit Fragment:**
 A fragment that displays a specific habits information, and a list of associated habit events.
-### Responsibility:
+|Responsibilities:|Collaborators:|
+|--------------|--------------|
+|Displays information about a specific habit|Habit|
+|Displays habit event list|Habit Event List|
+|Contains button to edit a habit|Edit Habit Fragment|
+|Contains button to edit a habit activity|Edit Habit Event Fragment|
+|Gets updates from database|FireStore DB|
 
-- Displays information about a specific habit
-- Displays habit event list
-- Contains button to edit a habit
-- Contains button to edit a habit activity
 
-### Collaborators:
-
-- Habit, Habit Event List, Edit Habit Activity, Edit Habit Event Activity
-
-## **Edit Habit Activity:**
-A activity that allows a user to edit a habits info, or create a new habit.
-### Responsibility:
-
-- Facilitates the editing and creation of new habits to add to the habit list
-- Change properties of a habit
-  - Title
-  - Reason
-  - Date to start
-
-### Collaborators:
-
-- Habit List (appends to this)
+## **Edit Habit Fragment:**
+A fragment that allows a user to edit a habits info, or create a new habit.
+|Responsibilities:|Collaborators:|
+|-----------------|--------------|
+|Facilitates the editing and creation of new habits to add to the habit list|View Habit Fragment|
+|Change properties of a habit (title,reason,date to start,privacy)|FireStore DB|
 
 ## **Habit List:**
 A list that contains all of a users habits.
-### Responsibility:
+|Responsibility:|Collaborators:|
+|---------------|--------------|
+|Knows all habits of an individual user|Habit|
+|Knows Visual Indicator of habits|Edit Habit Fragment|
+|Knows Name of habit|FireStore DB|
+|Gets update from database|
 
-- Contains all habits of an individual user
-  - Visual Indicator
-  - Name of habit
+## **FireStore DB:**
+The database used for this application.
+|Responsibility:|Collaborators:|
+|---------------|--------------|
+|Knows all user information||
+|Can intake queries to get user information||
 
-### Collaborators:
-
-- Habit, Edit Habit Activity
 
 ## **Daily Habit List:**
 A list that contains all of the habits a user must complete today.
-### Responsibility:
+|Responsibility:|Collaborators:|
+|---------------|--------------|
+|Contains all of the habits that need to be completed today|Habit|
+||Habit List|
 
-- Contains all of the habits that need to be completed today
 
-### Collaborators
-
-- Habit, Habit List
 
 ## **Habit Event:**
 A class that represents a event associated to a specific habit.
-### Responsibility:
-
-- Contains information about a specific event associated to a single user&#39;s hobby
-  - Image
-  - Comment
-  - Location
-  - Associated habit
-  - Date
-- Deletable
-
-### Collaborators:
-
-- Habit
+|Responsibility:|Collaborators:|
+|---------------|--------------|
+|Contains information about a specific event associated to a single user&#39;s habbit|Habit|
+|Knows Optional Image||
+|Knows Comment||
+|Knows Location||
+|Knows associated habit||
+|Knows date event made||
+|Deletable.||
 
 
-## **Edit Habit Event Activity:**
-A screen that allows a user to edit a habit events info, or add a new habit event.
-### Responsibility:
 
-- Facilitates the editing and creation of a new habit event
-- Add/ and or change properties of a habit event:
-  - Image
-  - Comment
-  - Location
-  - Associated habit
-  - Date
+## **Edit Habit Event Fragment:**
+A fragment that allows a user to edit a habit events info, or add a new habit event.
+|Responsibility:|Collaborators:|
+|---------------|--------------|
+|Facilitates the editing and creation of a new habit event|Habit|
+|Add/ and or change properties of a habit event (image,comment,location,etc.)|Habit Event|
+||View Habit Fragment|
 
-### Collaborators:
-
-- Habit, Habit Event, Habit Fragment
-
-## **Profile Activity:**
+## **Profile Fragment:**
 A activity that displays a users information, such as all of their habits and associated habit events, and all of the habits they must complete today.
-### Responsibility:
+|Responsibility:|Collaborators:|
+|---------------|--------------|
+|Displays all of a person&#39;s public habits and daily habits|Habit|
+|Knows information about a user|Habit Event|
+|If viewing your own profile lets a user see their followers and following|Habit List|
+|Contains a button that lets a user request to follow another user||
 
-- Displays all of a person&#39;s habits and daily habits
-- Contains information about a user
-  - Name
-  - Email
-- If viewing your own profile:
-  - Lets a user see their followers and following
-  - Contains a button that lets a user request to follow another user
 
-### Collaborators:
+## **Search Fragment:**
+A fragment that allows a user to search and request to follow another user of habitappt.
+|Responsibility:|Collaborators:|
+|---------------|--------------|
+|Search for users|Profile Fragment|
+|Make Follow Requests||
 
-- Habit, Habit Event, Habit List
-
-## **Search Activity:**
-A activity that allows a user to search and request to follow another user of habitappt.
-### Responsibility:
-
-- Search for users
-- Make Follow Requests
-
-### Collaborators:
-
-- Profile Activity
-
-## **Edit Profile Activity:**
+## **Edit Profile Fragment:**
 A activity that allows a user to edit their profiles details.
-### Responsibility:
-
-- Lets a user edit their profile details
-  - Password, username, etc.
-
-
-### Collaborators:
-
-- Profile Activity, Search Activity
+|Responsibility:|Collaborators:|
+|---------------|--------------|
+|Lets a user edit their profile details|Profile Fragment|
+||Search Fragment|
 
 ## **Navigation Bar:**
 A menu bar that appears at the bottom of every screen that allows a user to change between activities.
-### Responsibility:
+|Responsibility:|Collaborators:|
+|---------------|--------------|
+|Lets a user navigate to different activities from a floating menu bar at the bottom of their screen|Profile Fragment|
+||Daily Habit List|
+||Habit List|
 
-- Lets a user navigate to different activities from a floating menu bar at the bottom of their screen
-  - Profile Activity
-  - Daily Habit List
-  - Habit List
-
-
-### Collaborators:
-
-- Profile Activity, Daily Habit List, Habit List
