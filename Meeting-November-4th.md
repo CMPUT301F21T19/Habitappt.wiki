@@ -13,3 +13,6 @@ Agenda:
 - GO over rubric together. Rubric Questions
 - Discuss test cases comprehensiveness
 - Discuss account encryption through firebase for Part 4
+
+ToDo:
+- Discuss code refactoring after Part 3. Clean up codebase if needed before US for Part 4.
