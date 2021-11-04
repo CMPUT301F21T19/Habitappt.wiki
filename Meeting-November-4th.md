@@ -13,6 +13,3 @@ Agenda:
 - GO over rubric together. Rubric Questions
 - Discuss test cases comprehensiveness
 - Discuss account encryption through firebase for Part 4
-
-ToDo:
-- 
