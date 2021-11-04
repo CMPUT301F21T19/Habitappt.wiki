@@ -14,6 +14,5 @@ Agenda:
 - Discuss test cases comprehensiveness
 - Discuss account encryption through firebase for Part 4
 
-
 ToDo:
 - 
