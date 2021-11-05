@@ -18,7 +18,7 @@ Welcome to the Habitappt wiki! This wiki is used to keep track of our team meeti
 
 ### UI Mockup & Storyboard
 * This section has UI Mockup and Storyboarding for each Checkpoint of this project. There is an initial full mockup forPart 2. The mockups for the next parts grow as we fully implement requirements in our actual app.
-* [[Jump to UI Mockup & Storyboard|UI Mockup & Storyboard]]
+* [[Jump to UI Mockup & Storyboard|UI Mockup / Storyboard]]
 
 ### UML
 * This section has all of our UML diagrams for our full android project.
