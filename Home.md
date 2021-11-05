@@ -2,7 +2,7 @@ Welcome to the Habitappt wiki! This wiki is used to keep track of our team meeti
 
 ### CRC Cards
 * This section has all of our CRC cards that display our apps classes' responsibilities and contributors.
-* [Jump to CRC Cards](CRC Cards
+* [Jump to CRC Cards](CRC Cards)
 
 ### TA Meetings
 * This section contains the meeting agendas and meeting minutes for our meetings with our TA (mentor).
