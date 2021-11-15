@@ -29,5 +29,10 @@
 ### <ins>Discussion:</ins>
 
 - Assigned final user stories
-- Planning for demonstration
 
+- Planning for demonstration:
+1. Introduction to app as a whole
+2. Account creation and login functionality
+3. Show an old habit, show past habit events, add a habit event
+4. Create a new habit & habit event
+5. Finish off with a thank you and a bow!
