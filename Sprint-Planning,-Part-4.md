@@ -31,8 +31,12 @@
 - Assigned final user stories
 
 - Planning for demonstration:
-1. Introduction to app as a whole
-2. Account creation and login functionality
-3. Show an old habit, show past habit events, add a habit event
-4. Create a new habit & habit event
-5. Finish off with a thank you and a bow!
+
+1. Introduction to app as a whole : Andrew
+2. Account creation and login functionality : Logan
+3. Show daily habits, show all details and habit options : Hamzah
+4. Create a new habit "mealprep food", add a habit event with pic : Aden
+5. Show an old habit "mow grass", show past habit events, edit past habit event : Sohaib
+6. Delete habit event from "water plants", delete full habit "workout" : Abrar
+
+7. Finish off with a thank you and a bow!
