@@ -43,9 +43,7 @@
 ### <ins>Attended:</ins>
 - Everyone
 
-### <ins>Assignments:</ins>
-
-**US 01.08.02, reordering:** Aden, Abrar
+### <ins>User Stories:</ins>
 
 **US 01.09.01, visual indicator:** Aden, Abrar
 
@@ -60,9 +58,12 @@
 
 - Discussed reordering logic
 - Tested visual indicator so far, discussed better implementation
-- More Ui improvements
-
-
+- More UI improvements
+- Start creating tests
+- Display location better
+- update view habit event
+- followers list item should go to profile
+- add remove follower button
 
 
 
