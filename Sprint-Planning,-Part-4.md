@@ -17,10 +17,6 @@
 
 **US 05.03.01, view others habits:** Andrew, Logan
 
-**US 01.08.02, reordering:** Aden, Abrar
-
-**US 01.08.02, reordering:** Aden, Abrar
-
 **US 06.01.01, habit event location:** Sohaib, Hamzah
 
 **US 06.01.02, map:** Sohaib, Hamzah
@@ -40,3 +36,33 @@
 6. Delete habit event from "water plants", delete full habit "workout" : Abrar
 
 7. Finish off with a thank you and a bow!
+
+
+## Nov, 14th Meeting
+
+### <ins>Attended:</ins>
+- Everyone
+
+### <ins>Assignments:</ins>
+
+**US 01.08.02, reordering:** Aden, Abrar
+
+**US 01.09.01, visual indicator:** Aden, Abrar
+
+**US 01.08.02, reordering:** Aden, Abrar
+
+**US 06.01.01, habit event location:** Sohaib, Hamzah
+
+**US 06.01.02, map:** Sohaib, Hamzah
+
+
+### <ins>Discussion:</ins>
+
+- Discussed reordering logic
+- Tested visual indicator so far, discussed better implementation
+- More Ui improvements
+
+
+
+
+
