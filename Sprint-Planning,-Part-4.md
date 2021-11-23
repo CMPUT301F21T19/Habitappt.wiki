@@ -55,9 +55,11 @@
 
 ### <ins>Assignments:</ins>
 
-**CRC Cards:**
-**CRC Cards:**
-
+**CRC Cards:** Andrew
+**UML:** Aden, Hamzah
+**ReadMe:** Sohaib
+**UI Mockup:** Sohaib
+**Javadoc:** ERYONE
 
 ### <ins>Discussion:</ins>
 
