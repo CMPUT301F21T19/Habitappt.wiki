@@ -53,6 +53,11 @@
 
 **US 06.01.02, map:** Sohaib, Hamzah
 
+### <ins>Assignments:</ins>
+
+**CRC Cards:**
+**CRC Cards:**
+
 
 ### <ins>Discussion:</ins>
 
