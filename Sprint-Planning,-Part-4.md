@@ -92,6 +92,15 @@
 - Questions about Final Presentation
 
 ### <ins>Meeting Minutes:</ins>
+- Focus more on comments than marks
+- More input checking for editTexts etc. / Use text watcher for Edit Texts
+- Make intent tests for each User Story
+- More comprehensive Unit Tests for Model Classes. Testing Pre & Post conditions of Model Classes. i.e. Throw exceptions for Model Classes.
+- Write Inline Comments Along with Javadocs
+- 5 Minute Final Presentation, use gifs to save time, no text on slides
+- USe MVC in UML, Can have overlap
+- Package classes, ie. Model, UI, Fragments etc.
+
 
 
 
