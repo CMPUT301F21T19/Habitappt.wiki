@@ -100,6 +100,7 @@
 - 5 Minute Final Presentation, use gifs to save time, no text on slides
 - USe MVC in UML, Can have overlap
 - Package classes, ie. Model, UI, Fragments etc.
+- Update CRC Cards
 
 
 
