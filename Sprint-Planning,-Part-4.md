@@ -77,5 +77,22 @@
 - followers list item should go to profile
 - add remove follower button
 
+## Final TA Meeting, November 25th
+
+### <ins>Attended:</ins>
+- Everyone
+
+### <ins>TA Discussion:</ins>
+
+- Go over failing tests / less comments
+- Discuss Rubric
+- Discuss marking for Part 3
+- Object Oriented Design Marks, get help with UML diagram
+- Final Changes to UI/Functionality
+- Questions about Final Presentation
+
+### <ins>Meeting Minutes:</ins>
+
+
 
 
