@@ -1,4 +1,9 @@
 **_Please open image in new tabs to zoom in and get a clearer image._**
+
+# Part 4
+Final UI
+![](https://github.com/CMPUT301F21T19/Habitappt/blob/748bffd96608c70445f3446096c2e00d54fccc9d/docs/UI%20mockup%20Part4.png)
+
 # Part 2 
 Overall plan
 ![](https://github.com/CMPUT301F21T19/Habitappt/blob/main/docs/301%20project%20GUI.png)
